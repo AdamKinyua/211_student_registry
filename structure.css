@@ -1,0 +1,11 @@
+student_app/
+│
+├── main.py
+├── modules/
+│   └── registry.py
+│
+├── utils/
+│   └── file_ops.py
+│
+└── data/
+    └── students.json

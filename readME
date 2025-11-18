@@ -1,0 +1,20 @@
+students_registry/
+│
+├── data/
+│   ├── registry.csv
+│   └── registry.json
+│
+├── main_dir/
+│   └── convert_csv_to_json.py
+│
+├── modules_store/
+│   └── registry.py
+│
+├── utils/
+│   ├── csv2json.py
+│   ├── csv_reader.py
+│   └── file_ops.py
+│
+├── main.py
+├── readME
+└── structure.css
